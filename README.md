@@ -1,8 +1,6 @@
 # Puppy Website Clone
 
-A responsive full stack clone of [puppy.instabizweb.com](https://puppy.instabizweb.com/), built as the technical assignment for the Full Stack Developer role at Insta Biz Web.
-
-**Loom walkthrough:** [ADD LOOM URL]
+A responsive full stack clone of [puppy.instabizweb.com](https://puppy.instabizweb.com/).
 
 ![Screenshot](./client/public/screenshot.png)
 
@@ -261,12 +259,8 @@ I used AI tools to speed up development and then reviewed and edited the generat
 - Add real e-mail or WhatsApp notifications when a form is submitted
 - Further image optimisation (responsive `srcset` sizes)
 
-## Disclaimer
-
-This project was created only for evaluation purposes as part of a job assignment. All design credit belongs to the original reference website.
 
 ## Author
 
 **Jensi**
 Full Stack Developer
-GitHub: [ADD GITHUB PROFILE] | LinkedIn: [ADD LINKEDIN]
